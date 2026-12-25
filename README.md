@@ -14,3 +14,13 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+I am Kuan Wei (Greg), a Stanford graduate in Computer Science. I used to be the Cofounder (Tech, Product, Strategy) of RoadFlex. RoadFlex was raised millions in funding, secured a debt term sheet and was acquired by a Canadian Public Company. RoadFlex was admitted into StartX and received the Sourcewell Government Contract.
+
+## Skills
+<img width="1716" height="798" alt="Screenshot 2026-12-24 at 5 45 22 PM" src="https://github.com/user-attachments/assets/3a6dc632-0914-448c-88dc-8cc73195e1fa" />
+
+## Reach Me
+<img width="793" height="90" alt="Group 5 (3)" src="https://github.com/user-attachments/assets/4d704e56-4c66-45fc-9860-ac883f9a94bb" />
+
+## Fun Facts/ Enjoyment
+I enjoy watching lottery-ticket broadway shows, creating and solving math problems, and building software projects.
