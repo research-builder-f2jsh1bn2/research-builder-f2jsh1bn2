@@ -14,7 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-I am Kuan Wei (Greg), a Stanford graduate in Computer Science. For the past 5 years, I was the Cofounder (Tech, Product, Strategy) of RoadFlex. RoadFlex raised millions in venture funding, secured a debt term sheet and was acquired by a Canadian Public Company. RoadFlex was admitted into StartX and received the Sourcewell Government Contract.
+I am Kuan Wei (Greg), a Stanford graduate in Computer Science. For the past 5 years, I was the Cofounder (Tech, Product, Strategy) of RoadFlex. RoadFlex raised millions in venture funding, secured a debt term sheet and was acquired by a Canadian Public Company. RoadFlex was admitted into StartX and received the Sourcewell Government Contract. My pronouns are he/him.
 
 ## Skills
 <div>
@@ -36,14 +36,14 @@ I am Kuan Wei (Greg), a Stanford graduate in Computer Science. For the past 5 ye
 </div>
 
 ## Reach Me
-<span>
+<div>
   <a href="https://www.linkedin.com/in/gregsoh/">
     <img width="154" height="36" alt="LinkedIn" src="https://github.com/user-attachments/assets/d715f689-b927-4b94-8e61-76f730129c8e" />
   </a>
   <a href="mailto:gregsoh38@gmail.com">
     <img width="154" height="36" alt="Email" src="https://github.com/user-attachments/assets/f894472c-95ab-44fd-af7c-dbcb74ea5402" />
   </a>
-</span>
+</div>
 
 ## Fun Facts/ Enjoyment
 I enjoy watching lottery-ticket broadway shows, creating and solving math problems, and building software projects.
