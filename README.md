@@ -37,8 +37,12 @@ I am Kuan Wei (Greg), a Stanford graduate in Computer Science. For the past 5 ye
 
 ## Reach Me
 <span>
-  <img width="154" height="36" alt="LinkedIn" src="https://github.com/user-attachments/assets/d715f689-b927-4b94-8e61-76f730129c8e" />
-  <img width="154" height="36" alt="Email" src="https://github.com/user-attachments/assets/f894472c-95ab-44fd-af7c-dbcb74ea5402" />
+  <a href="https://www.linkedin.com/in/gregsoh/">
+    <img width="154" height="36" alt="LinkedIn" src="https://github.com/user-attachments/assets/d715f689-b927-4b94-8e61-76f730129c8e" />
+  </a>
+  <a href="mailto:gregsoh38@gmail.com">
+    <img width="154" height="36" alt="Email" src="https://github.com/user-attachments/assets/f894472c-95ab-44fd-af7c-dbcb74ea5402" />
+  </a>
 </span>
 
 ## Fun Facts/ Enjoyment
