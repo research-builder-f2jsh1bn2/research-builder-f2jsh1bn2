@@ -18,6 +18,7 @@ I am Kuan Wei (Greg), a Stanford graduate in Computer Science and Management Sci
   <img width="154" height="36" alt="Scikit" src="https://github.com/user-attachments/assets/c23025ee-904f-4a6b-a305-ebc44c9041a1" />
   <img width="154" height="36" alt="Prisma" src="https://github.com/user-attachments/assets/7cb603b3-5f84-458b-a8ef-a9c631683fe7" />
   <img width="154" height="36" alt="Docker" src="https://github.com/user-attachments/assets/57408909-ee60-4037-ba97-839553ac96b7" />
+  <img width="154" height="36" alt="Java" src="https://github.com/user-attachments/assets/85941d92-e131-4600-925b-81e05a296307" />
 </div>
 
 ## Reach Me
