@@ -1,3 +1,5 @@
+// Copyright (c) 2026 Kuan Wei (Greg) Soh. All rights reserved.
+
 use dotenvy::dotenv;
 use reqwest::blocking::Client;
 use serde::Deserialize;
