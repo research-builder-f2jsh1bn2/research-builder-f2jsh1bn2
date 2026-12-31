@@ -33,3 +33,6 @@ I am Kuan Wei (Greg), a Stanford graduate in Computer Science and Management Sci
 
 ## Fun Facts/ Enjoyment
 I enjoy watching lottery-ticket broadway shows, creating and solving math problems, and building software projects.
+
+## Github Statistics
+<img src="assets/stats.svg" alt="GitHub Stats" width="100%" />

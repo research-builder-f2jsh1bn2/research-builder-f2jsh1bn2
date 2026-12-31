@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1350 750" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141923"/>
+      <stop offset="100%" stop-color="#1c222e"/>
+    </linearGradient>
+    <pattern id="grid" width="45" height="45" patternUnits="userSpaceOnUse">
+      <path d="M45 0H0V45" fill="none" stroke="#2a3241" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1350" height="750" fill="url(#bg-grad)"/>
+  <rect width="1350" height="750" fill="url(#grid)"/>
+
+  <g transform="translate(80,85)" font-family="monospace" font-size="10" fill="#525d73">
+    <text x="0" y="10">1</text><rect x="25" y="3" width="30" height="4" rx="2" fill="#4f5b70"/><rect x="60" y="3" width="50" height="4" rx="2" fill="#6b778d"/><text x="115" y="10">{</text>
+    <text x="0" y="24">2</text><rect x="40" y="17" width="45" height="4" rx="2" fill="#5d6980"/><text x="90" y="24">) {</text>
+    <text x="0" y="38">3</text><rect x="55" y="31" width="75" height="4" rx="2" fill="#4f5b70"/><rect x="135" y="31" width="60" height="4" rx="2" fill="#6b778d"/><text x="200" y="38">{</text>
+    <text x="0" y="52">4</text><rect x="70" y="45" width="90" height="4" rx="2" fill="#5d6980"/><rect x="165" y="45" width="110" height="4" rx="2" fill="#b38867"/><text x="280" y="52">);</text>
+    <text x="0" y="66">5</text><rect x="70" y="59" width="40" height="4" rx="2" fill="#6b778d"/><rect x="115" y="59" width="35" height="4" rx="2" fill="#8fa0bf"/><text x="155" y="66">: 0);</text>
+    <text x="0" y="80">6</text><rect x="55" y="73" width="65" height="4" rx="2" fill="#4f5b70"/><rect x="125" y="73" width="55" height="4" rx="2" fill="#6b778d"/>
+    <text x="0" y="94">7</text><text x="40" y="94">});</text>
+    <text x="0" y="108">8</text><text x="0" y="122">9</text><rect x="25" y="115" width="40" height="4" rx="2" fill="#4f5b70"/><rect x="70" y="115" width="45" height="4" rx="2" fill="#6b778d"/><text x="120" y="122">{</text>
+    <text x="-5" y="136">10</text><rect x="40" y="129" width="25" height="4" rx="2" fill="#5d6980"/><text x="70" y="136">(</text><rect x="80" y="129" width="60" height="4" rx="2" fill="#6b778d"/><rect x="145" y="129" width="45" height="4" rx="2" fill="#b38867"/><rect x="195" y="129" width="65" height="4" rx="2" fill="#5d6980"/><text x="265" y="136">;</text>
+    <text x="-5" y="150">11</text><rect x="55" y="143" width="50" height="4" rx="2" fill="#8fa0bf"/><rect x="110" y="143" width="70" height="4" rx="2" fill="#b38867"/><rect x="185" y="143" width="45" height="4" rx="2" fill="#6b778d"/>
+    <text x="-5" y="164">12</text><rect x="55" y="157" width="80" height="4" rx="2" fill="#5d6980"/><rect x="140" y="157" width="40" height="4" rx="2" fill="#4f5b70"/><text x="185" y="164">;</text>
+    <text x="-5" y="178">13</text><rect x="40" y="171" width="40" height="4" rx="2" fill="#6b778d"/><text x="85" y="178">;</text>
+    <text x="-5" y="192">14</text><text x="25" y="192">}</text>
+  </g>
+
+  <text x="80" y="390" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="1.5" fill="#ffffff">RESEARCHER-X<tspan fill="#d49b72" font-weight="400">⊕</tspan>R-BUILDER</text>
+
+  <g transform="translate(80,485)" font-family="monospace" font-size="10" fill="#525d73">
+    <text x="0" y="10">1</text><text x="15" y="10">{</text>
+    <text x="0" y="24">2</text><rect x="30" y="17" width="45" height="4" rx="2" fill="#5d6980"/><text x="80" y="24">) {</text>
+    <text x="0" y="38">3</text><rect x="45" y="31" width="35" height="4" rx="2" fill="#6b778d"/><text x="85" y="38">()</text>
+    <text x="0" y="52">4</text><rect x="60" y="45" width="85" height="4" rx="2" fill="#4f5b70"/><text x="150" y="52">{</text>
+    <text x="0" y="66">5</text><rect x="60" y="59" width="95" height="4" rx="2" fill="#5d6980"/><text x="160" y="66">(</text><rect x="170" y="59" width="85" height="4" rx="2" fill="#b38867"/><text x="260" y="66">);</text>
+    <text x="0" y="80">6</text><rect x="60" y="73" width="50" height="4" rx="2" fill="#6b778d"/><rect x="115" y="73" width="95" height="4" rx="2" fill="#5d6980"/><text x="215" y="80">;</text>
+    <text x="0" y="94">7</text><rect x="45" y="87" width="60" height="4" rx="2" fill="#4f5b70"/>
+    <text x="0" y="108">8</text><text x="30" y="108">}</text>
+    <text x="0" y="122">9</text><text x="15" y="122">}</text>
+  </g>
+  <g transform="translate(0,-82.5)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <rect x="900" y="235" width="370" height="445" rx="16" fill="#191f2b" stroke="#d49b72" stroke-width="2"/>
+    <text x="930" y="279" fill="#ffffff" font-size="24" font-weight="700">GitHub Stats</text>
+    <path d="M930 298H1240" stroke="#354052" stroke-width="1"/>
+    <rect x="925" y="315" width="320" height="52" rx="9" fill="#202735"/>
+    <circle cx="947" cy="341" r="5" fill="#d49b72"/>
+    <text x="965" y="346" fill="#aeb9cb" font-size="15">Repositories</text>
+    <text id="repositories" x="1225" y="347" text-anchor="end" fill="#ffffff" font-size="17" font-weight="700">{{repositories}}</text>
+    <rect x="925" y="380" width="320" height="52" rx="9" fill="#202735"/>
+    <circle cx="947" cy="406" r="5" fill="#8fa0bf"/>
+    <text x="965" y="411" fill="#aeb9cb" font-size="15">Stars</text>
+    <text id="stars" x="1225" y="412" text-anchor="end" fill="#ffffff" font-size="17" font-weight="700">{{stars}}</text>
+    <rect x="925" y="445" width="320" height="52" rx="9" fill="#202735"/>
+    <circle cx="947" cy="471" r="5" fill="#6b778d"/>
+    <text x="965" y="476" fill="#aeb9cb" font-size="15">Contributions</text>
+    <text id="contributions" x="1225" y="477" text-anchor="end" fill="#ffffff" font-size="17" font-weight="700">{{contributions}}</text>
+    <text x="930" y="545" fill="#ffffff" font-size="18" font-weight="700">Recent Commits</text>
+    <path d="M930 560H1240" stroke="#354052" stroke-width="1"/>
+    <circle cx="937" cy="586" r="4" fill="#d49b72"/>
+    <text id="commit_1" x="952" y="591" fill="#aeb9cb" font-size="13">{{commit_1}}</text>
+    <circle cx="937" cy="618" r="4" fill="#8fa0bf"/>
+    <text id="commit_2" x="952" y="623" fill="#aeb9cb" font-size="13">{{commit_2}}</text>
+    <circle cx="937" cy="650" r="4" fill="#6b778d"/>
+    <text id="commit_3" x="952" y="655" fill="#aeb9cb" font-size="13">{{commit_3}}</text>
+  </g>
+</svg>
