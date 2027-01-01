@@ -63,12 +63,12 @@
       <text id="language_4_percentage" x="570" y="248" text-anchor="end" fill="#aeb9cb">1.4%</text>
       
       <circle cx="265" cy="243" r="5" fill="{{color_5}}"/>
-      <text id="language_4_name" x="282" y="248" fill="#dce2ec"></text>
-      <text id="language_4_percentage" x="570" y="248" text-anchor="end" fill="#aeb9cb"></text>
+      <text id="language_5_name" x="282" y="248" fill="#dce2ec"></text>
+      <text id="language_5_percentage" x="570" y="248" text-anchor="end" fill="#aeb9cb"></text>
       
       <circle cx="265" cy="243" r="5" fill="{{color_6}}"/>
-      <text id="language_4_name" x="282" y="248" fill="#dce2ec"></text>
-      <text id="language_4_percentage" x="570" y="248" text-anchor="end" fill="#aeb9cb"></text>
+      <text id="language_6_name" x="282" y="248" fill="#dce2ec"></text>
+      <text id="language_6_percentage" x="570" y="248" text-anchor="end" fill="#aeb9cb"></text>
     </g>
   </g>
 
