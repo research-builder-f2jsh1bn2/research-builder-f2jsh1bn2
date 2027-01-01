@@ -97,7 +97,7 @@ struct LanguageStat {
     color: String,
 }
 
-const MAX_COMMIT_CHARS: usize = 50;
+const MAX_COMMIT_CHARS: usize = 45;
 
 // First line of a commit message, shortened to fit the stats card
 fn commit_headline(message: &str) -> String {
