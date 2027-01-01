@@ -7,7 +7,7 @@ on:
     branches: [main]
   schedule:
     # Runs every 6 hours
-    - cron: '0 */6 * * *'
+    - cron: '0 * * * *'
   workflow_dispatch: # Allows manual triggers from the GitHub Actions tab
 
 permissions:
