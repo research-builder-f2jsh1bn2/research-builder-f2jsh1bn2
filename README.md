@@ -1,5 +1,5 @@
 ## Hi there 👋
-I am Kuan Wei (Greg), a Stanford graduate in Computer Science and Management Science & Engineering. For the past 5 years, I was the Cofounder (Tech, Product, Strategy) of RoadFlex. RoadFlex raised millions in venture funding, secured a debt term sheet and was acquired by a Canadian Public Company. RoadFlex was admitted into StartX and received the Sourcewell Government Contract. My pronouns are he/him.
+I am Greg, a Stanford graduate in Computer Science and Management Science & Engineering. For the past 5 years, I was the Cofounder (Tech, Product, Strategy) of RoadFlex. RoadFlex raised millions in venture funding, secured a debt term sheet and was acquired by a Canadian Public Company. RoadFlex was admitted into StartX and received the Sourcewell Government Contract. My pronouns are he/him.
 
 ## Skills
 <div>
