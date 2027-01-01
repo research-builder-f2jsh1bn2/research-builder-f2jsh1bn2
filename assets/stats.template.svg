@@ -37,38 +37,35 @@
 
     <g transform="rotate(-90 130 160)" fill="none" stroke-width="20">
       <circle cx="130" cy="160" r="70" stroke="#252d3b"/>
-      <circle cx="130" cy="160" r="70" stroke="#d49b72" stroke-dasharray="176 264" stroke-dashoffset="0"/>
-      <circle cx="130" cy="160" r="70" stroke="#8fa0bf" stroke-dasharray="123 317" stroke-dashoffset="-176"/>
-      <circle cx="130" cy="160" r="70" stroke="#6b778d" stroke-dasharray="88 352" stroke-dashoffset="-299"/>
-      <circle cx="130" cy="160" r="70" stroke="#557c8c" stroke-dasharray="53 387" stroke-dashoffset="-387"/>
+      {{donut_segments}}
     </g>
     <text x="130" y="154" text-anchor="middle" fill="#aeb9cb" font-size="12">TOTAL</text>
     <text x="130" y="178" text-anchor="middle" fill="#ffffff" font-size="22" font-weight="700">{{language_count}}</text>
 
     <g font-size="15">
-      <circle cx="265" cy="111" r="5" fill="{{color_1}}"/>
-      <text id="language_1_name" x="282" y="116" fill="#dce2ec">{{language_1}}</text>
-      <text id="language_1_percentage" x="570" y="116" text-anchor="end" fill="#aeb9cb">{{language_1_percentage}}</text>
+      <circle cx="265" cy="101" r="5" fill="{{color_1}}"/>
+      <text id="language_1_name" x="282" y="106" fill="#dce2ec">{{language_1}}</text>
+      <text id="language_1_percentage" x="570" y="106" text-anchor="end" fill="#aeb9cb">{{language_1_percentage}}</text>
 
-      <circle cx="265" cy="155" r="5" fill="{{color_2}}"/>
-      <text id="language_2_name" x="282" y="160" fill="#dce2ec">{{language_2}}</text>
-      <text id="language_2_percentage" x="570" y="160" text-anchor="end" fill="#aeb9cb">{{language_2_percentage}}</text>
+      <circle cx="265" cy="139" r="5" fill="{{color_2}}"/>
+      <text id="language_2_name" x="282" y="144" fill="#dce2ec">{{language_2}}</text>
+      <text id="language_2_percentage" x="570" y="144" text-anchor="end" fill="#aeb9cb">{{language_2_percentage}}</text>
 
-      <circle cx="265" cy="199" r="5" fill="{{color_3}}"/>
-      <text id="language_3_name" x="282" y="204" fill="#dce2ec">{{language_3}}</text>
-      <text id="language_3_percentage" x="570" y="204" text-anchor="end" fill="#aeb9cb">{{language_3_percentage}}</text>
+      <circle cx="265" cy="177" r="5" fill="{{color_3}}"/>
+      <text id="language_3_name" x="282" y="182" fill="#dce2ec">{{language_3}}</text>
+      <text id="language_3_percentage" x="570" y="182" text-anchor="end" fill="#aeb9cb">{{language_3_percentage}}</text>
 
-      <circle cx="265" cy="243" r="5" fill="{{color_4}}"/>
-      <text id="language_4_name" x="282" y="248" fill="#dce2ec">{{language_4}}</text>
-      <text id="language_4_percentage" x="570" y="248" text-anchor="end" fill="#aeb9cb">{{language_4_percentage}}</text>
-      
-      <circle cx="265" cy="243" r="5" fill="{{color_5}}"/>
-      <text id="language_5_name" x="282" y="248" fill="#dce2ec">{{language_5}}</text>
-      <text id="language_5_percentage" x="570" y="248" text-anchor="end" fill="#aeb9cb">{{language_5_percentage}}</text>
-      
-      <circle cx="265" cy="243" r="5" fill="{{color_6}}"/>
-      <text id="language_6_name" x="282" y="248" fill="#dce2ec">{{language_6}}</text>
-      <text id="language_6_percentage" x="570" y="248" text-anchor="end" fill="#aeb9cb">{{language_6_percentage}}</text>
+      <circle cx="265" cy="215" r="5" fill="{{color_4}}"/>
+      <text id="language_4_name" x="282" y="220" fill="#dce2ec">{{language_4}}</text>
+      <text id="language_4_percentage" x="570" y="220" text-anchor="end" fill="#aeb9cb">{{language_4_percentage}}</text>
+
+      <circle cx="265" cy="253" r="5" fill="{{color_5}}"/>
+      <text id="language_5_name" x="282" y="258" fill="#dce2ec">{{language_5}}</text>
+      <text id="language_5_percentage" x="570" y="258" text-anchor="end" fill="#aeb9cb">{{language_5_percentage}}</text>
+
+      <circle cx="265" cy="291" r="5" fill="{{color_6}}"/>
+      <text id="language_6_name" x="282" y="296" fill="#dce2ec">{{language_6}}</text>
+      <text id="language_6_percentage" x="570" y="296" text-anchor="end" fill="#aeb9cb">{{language_6_percentage}}</text>
     </g>
   </g>
 

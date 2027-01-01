@@ -135,3 +135,38 @@ fn language_stats_missing_color_uses_fallback() {
 fn language_stats_no_repos_is_empty() {
     assert!(calculate_language_stats(&user_from_json("[]")).is_empty());
 }
+
+// donut_segments
+
+fn lang(name: &str, percentage: f64) -> LanguageStat {
+    LanguageStat {
+        name: name.to_string(),
+        bytes: 0,
+        percentage,
+        color: "#000000".to_string(),
+    }
+}
+
+#[test]
+fn donut_no_languages_is_empty() {
+    assert_eq!(donut_segments(&[]), "");
+}
+
+#[test]
+fn donut_single_language_fills_circle() {
+    let circumference = 2.0 * std::f64::consts::PI * DONUT_RADIUS;
+    let svg = donut_segments(&[lang("Rust", 100.0)]);
+    assert!(svg.contains(&format!("stroke-dasharray=\"{circumference:.2} 0.00\"")));
+    assert!(
+        svg.contains("stroke-dashoffset=\"0.00\"") || svg.contains("stroke-dashoffset=\"-0.00\"")
+    );
+}
+
+#[test]
+fn donut_second_segment_starts_where_first_ends() {
+    let circumference = 2.0 * std::f64::consts::PI * DONUT_RADIUS;
+    let svg = donut_segments(&[lang("Rust", 25.0), lang("Python", 75.0)]);
+    let first_length = 0.25 * circumference;
+    assert_eq!(svg.matches("<circle").count(), 2);
+    assert!(svg.contains(&format!("stroke-dashoffset=\"{:.2}\"", -first_length)));
+}
