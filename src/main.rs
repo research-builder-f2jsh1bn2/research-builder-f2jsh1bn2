@@ -292,6 +292,8 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
         .replace("{{color_2}}", &color[1])
         .replace("{{color_3}}", &color[2])
         .replace("{{color_4}}", &color[3])
+        .replace("{{color_5}}", &color[4])
+        .replace("{{color_6}}", &color[5])
         .replace("{{language_1}}", &languages[0])
         .replace("{{language_2}}", &languages[1])
         .replace("{{language_3}}", &languages[2])
