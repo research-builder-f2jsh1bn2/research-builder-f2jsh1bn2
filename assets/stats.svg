@@ -37,7 +37,7 @@
 
     <g transform="rotate(-90 130 160)" fill="none" stroke-width="20">
       <circle cx="130" cy="160" r="70" stroke="#252d3b"/>
-      <circle cx="130" cy="160" r="70" stroke="#3572A5" stroke-dasharray="283.13 156.69" stroke-dashoffset="-0.00"/><circle cx="130" cy="160" r="70" stroke="#3178c6" stroke-dasharray="84.26 355.56" stroke-dashoffset="-283.13"/><circle cx="130" cy="160" r="70" stroke="#dea584" stroke-dasharray="61.18 378.64" stroke-dashoffset="-367.39"/><circle cx="130" cy="160" r="70" stroke="#858585" stroke-dasharray="6.06 433.77" stroke-dashoffset="-428.58"/><circle cx="130" cy="160" r="70" stroke="#f1e05a" stroke-dasharray="3.02 436.80" stroke-dashoffset="-434.63"/><circle cx="130" cy="160" r="70" stroke="#663399" stroke-dasharray="2.17 437.65" stroke-dashoffset="-437.65"/>
+      <circle cx="130" cy="160" r="70" stroke="#3572A5" stroke-dasharray="278.81 161.01" stroke-dashoffset="-0.00"/><circle cx="130" cy="160" r="70" stroke="#3178c6" stroke-dasharray="82.98 356.85" stroke-dashoffset="-278.81"/><circle cx="130" cy="160" r="70" stroke="#dea584" stroke-dasharray="66.96 372.86" stroke-dashoffset="-361.79"/><circle cx="130" cy="160" r="70" stroke="#858585" stroke-dasharray="5.96 433.86" stroke-dashoffset="-428.75"/><circle cx="130" cy="160" r="70" stroke="#f1e05a" stroke-dasharray="2.97 436.85" stroke-dashoffset="-434.71"/><circle cx="130" cy="160" r="70" stroke="#663399" stroke-dasharray="2.14 437.69" stroke-dashoffset="-437.69"/>
     </g>
     <text x="130" y="154" text-anchor="middle" fill="#aeb9cb" font-size="12">TOTAL</text>
     <text x="130" y="178" text-anchor="middle" fill="#ffffff" font-size="22" font-weight="700">6</text>
@@ -45,15 +45,15 @@
     <g font-size="15">
       <circle cx="265" cy="101" r="5" fill="#3572A5"/>
       <text id="language_1_name" x="282" y="106" fill="#dce2ec">Python</text>
-      <text id="language_1_percentage" x="570" y="106" text-anchor="end" fill="#aeb9cb">64.4%</text>
+      <text id="language_1_percentage" x="570" y="106" text-anchor="end" fill="#aeb9cb">63.4%</text>
 
       <circle cx="265" cy="139" r="5" fill="#3178c6"/>
       <text id="language_2_name" x="282" y="144" fill="#dce2ec">TypeScript</text>
-      <text id="language_2_percentage" x="570" y="144" text-anchor="end" fill="#aeb9cb">19.2%</text>
+      <text id="language_2_percentage" x="570" y="144" text-anchor="end" fill="#aeb9cb">18.9%</text>
 
       <circle cx="265" cy="177" r="5" fill="#dea584"/>
       <text id="language_3_name" x="282" y="182" fill="#dce2ec">Rust</text>
-      <text id="language_3_percentage" x="570" y="182" text-anchor="end" fill="#aeb9cb">13.9%</text>
+      <text id="language_3_percentage" x="570" y="182" text-anchor="end" fill="#aeb9cb">15.2%</text>
 
       <circle cx="265" cy="215" r="5" fill="#858585"/>
       <text id="language_4_name" x="282" y="220" fill="#dce2ec">RenderScript</text>
@@ -80,7 +80,7 @@
     <rect x="925" y="380" width="320" height="52" rx="9" fill="#202735"/>
     <circle cx="947" cy="406" r="5" fill="#8fa0bf"/>
     <text x="965" y="411" fill="#aeb9cb" font-size="15">Stars</text>
-    <text id="stars" x="1225" y="412" text-anchor="end" fill="#ffffff" font-size="17" font-weight="700">0</text>
+    <text id="stars" x="1225" y="412" text-anchor="end" fill="#ffffff" font-size="17" font-weight="700">2</text>
     <rect x="925" y="445" width="320" height="52" rx="9" fill="#202735"/>
     <circle cx="947" cy="471" r="5" fill="#6b778d"/>
     <text x="965" y="476" fill="#aeb9cb" font-size="15">Contributions</text>
