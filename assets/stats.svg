@@ -43,24 +43,24 @@
       <circle cx="130" cy="160" r="70" stroke="#557c8c" stroke-dasharray="53 387" stroke-dashoffset="-387"/>
     </g>
     <text x="130" y="154" text-anchor="middle" fill="#aeb9cb" font-size="12">TOTAL</text>
-    <text x="130" y="178" text-anchor="middle" fill="#ffffff" font-size="22" font-weight="700">2</text>
+    <text x="130" y="178" text-anchor="middle" fill="#ffffff" font-size="22" font-weight="700">6</text>
 
     <g font-size="15">
-      <circle cx="265" cy="111" r="5" fill="#dea584"/>
-      <text id="language_1_name" x="282" y="116" fill="#dce2ec">Rust</text>
-      <text id="language_1_percentage" x="570" y="116" text-anchor="end" fill="#aeb9cb">82.0%</text>
+      <circle cx="265" cy="111" r="5" fill="#3572A5"/>
+      <text id="language_1_name" x="282" y="116" fill="#dce2ec">Python</text>
+      <text id="language_1_percentage" x="570" y="116" text-anchor="end" fill="#aeb9cb">69.9%</text>
 
-      <circle cx="265" cy="155" r="5" fill="#858585"/>
-      <text id="language_2_name" x="282" y="160" fill="#dce2ec">RenderScript</text>
-      <text id="language_2_percentage" x="570" y="160" text-anchor="end" fill="#aeb9cb">18.0%</text>
+      <circle cx="265" cy="155" r="5" fill="#3178c6"/>
+      <text id="language_2_name" x="282" y="160" fill="#dce2ec">TypeScript</text>
+      <text id="language_2_percentage" x="570" y="160" text-anchor="end" fill="#aeb9cb">20.8%</text>
 
-      <circle cx="265" cy="199" r="5" fill="transparent"/>
-      <text id="language_3_name" x="282" y="204" fill="#dce2ec"></text>
-      <text id="language_3_percentage" x="570" y="204" text-anchor="end" fill="#aeb9cb"></text>
+      <circle cx="265" cy="199" r="5" fill="#dea584"/>
+      <text id="language_3_name" x="282" y="204" fill="#dce2ec">Rust</text>
+      <text id="language_3_percentage" x="570" y="204" text-anchor="end" fill="#aeb9cb">6.6%</text>
 
-      <circle cx="265" cy="243" r="5" fill="transparent"/>
-      <text id="language_4_name" x="282" y="248" fill="#dce2ec"></text>
-      <text id="language_4_percentage" x="570" y="248" text-anchor="end" fill="#aeb9cb"></text>
+      <circle cx="265" cy="243" r="5" fill="#858585"/>
+      <text id="language_4_name" x="282" y="248" fill="#dce2ec">RenderScript</text>
+      <text id="language_4_percentage" x="570" y="248" text-anchor="end" fill="#aeb9cb">1.4%</text>
     </g>
   </g>
 
@@ -71,7 +71,7 @@
     <rect x="925" y="315" width="320" height="52" rx="9" fill="#202735"/>
     <circle cx="947" cy="341" r="5" fill="#d49b72"/>
     <text x="965" y="346" fill="#aeb9cb" font-size="15">Repositories</text>
-    <text id="repositories" x="1225" y="347" text-anchor="end" fill="#ffffff" font-size="17" font-weight="700">6</text>
+    <text id="repositories" x="1225" y="347" text-anchor="end" fill="#ffffff" font-size="17" font-weight="700">5</text>
     <rect x="925" y="380" width="320" height="52" rx="9" fill="#202735"/>
     <circle cx="947" cy="406" r="5" fill="#8fa0bf"/>
     <text x="965" y="411" fill="#aeb9cb" font-size="15">Stars</text>
@@ -79,7 +79,7 @@
     <rect x="925" y="445" width="320" height="52" rx="9" fill="#202735"/>
     <circle cx="947" cy="471" r="5" fill="#6b778d"/>
     <text x="965" y="476" fill="#aeb9cb" font-size="15">Contributions</text>
-    <text id="contributions" x="1225" y="477" text-anchor="end" fill="#ffffff" font-size="17" font-weight="700">285</text>
+    <text id="contributions" x="1225" y="477" text-anchor="end" fill="#ffffff" font-size="17" font-weight="700">279</text>
     <text x="930" y="545" fill="#ffffff" font-size="18" font-weight="700">Recent Commits</text>
     <path d="M930 560H1240" stroke="#354052" stroke-width="1"/>
     <circle cx="937" cy="586" r="4" fill="#d49b72"/>
