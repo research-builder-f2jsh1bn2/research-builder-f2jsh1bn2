@@ -31,9 +31,9 @@ Shadowing is unique to Rust and allows users to redefine variables. This can be 
 
 /* Question 4
 What are the commands for Rust?
-cargo build: compiles your projec in debug mode
+cargo build: compiles your project in debug mode
 cargo run: compiles and immediately executes your program
-cargo run --release: for he final or production run
+cargo run --release: for the final or production run
 cargo test: runs all unit and integration tests
 cargo fmt: format the entire project
 */

@@ -228,10 +228,10 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
         languages_percentage.push(format!("{:.1}%", lang.percentage));
         color.push(lang.color.clone());
     }
-    // Fewer than 4 languages: leave the unused slots blank
-    languages.resize(4, String::new());
-    languages_percentage.resize(4, String::new());
-    color.resize(4, "transparent".to_string());
+    // Fewer than 6 languages: leave the unused slots blank
+    languages.resize(6, String::new());
+    languages_percentage.resize(6, String::new());
+    color.resize(6, "transparent".to_string());
 
     let total_stars: u32 = user
         .repositories
@@ -296,10 +296,14 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
         .replace("{{language_2}}", &languages[1])
         .replace("{{language_3}}", &languages[2])
         .replace("{{language_4}}", &languages[3])
+        .replace("{{language_5}}", &languages[4])
+        .replace("{{language_6}}", &languages[5])
         .replace("{{language_1_percentage}}", &languages_percentage[0])
         .replace("{{language_2_percentage}}", &languages_percentage[1])
         .replace("{{language_3_percentage}}", &languages_percentage[2])
-        .replace("{{language_4_percentage}}", &languages_percentage[3]);
+        .replace("{{language_4_percentage}}", &languages_percentage[3])
+        .replace("{{language_5_percentage}}", &languages_percentage[4])
+        .replace("{{language_6_percentage}}", &languages_percentage[5]);
     fs::write(SVG_OUTPUT, svg)?;
     println!("Wrote {SVG_OUTPUT}");
 
