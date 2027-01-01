@@ -6,7 +6,7 @@ on:
   pull_request:
     branches: [main]
   schedule:
-    # Runs every 6 hours
+    # Runs every 3 hours
     - cron: '0 */3 * * *'
   workflow_dispatch: # Allows manual triggers from the GitHub Actions tab
 

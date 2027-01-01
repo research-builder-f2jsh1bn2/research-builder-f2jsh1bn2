@@ -97,7 +97,7 @@ struct LanguageStat {
     color: String,
 }
 
-const MAX_COMMIT_CHARS: usize = 45;
+const MAX_COMMIT_CHARS: usize = 42;
 
 // First line of a commit message, shortened to fit the stats card
 fn commit_headline(message: &str) -> String {
@@ -117,7 +117,29 @@ fn xml_escape(text: &str) -> String {
         .replace('"', "&quot;")
 }
 
-//Calculate language statistics
+const LANGUAGE_SLOTS: usize = 6;
+const COMMIT_SLOTS: usize = 3;
+const DONUT_RADIUS: f64 = 70.0;
+
+// One donut arc per language, laid end to end around the circle
+fn donut_segments(stats: &[LanguageStat]) -> String {
+    let circumference = 2.0 * std::f64::consts::PI * DONUT_RADIUS;
+    let mut offset = 0.0;
+    let mut segments = String::new();
+    for lang in stats {
+        let length = lang.percentage / 100.0 * circumference;
+        segments.push_str(&format!(
+            "<circle cx=\"130\" cy=\"160\" r=\"{DONUT_RADIUS}\" stroke=\"{}\" stroke-dasharray=\"{length:.2} {:.2}\" stroke-dashoffset=\"{:.2}\"/>",
+            xml_escape(&lang.color),
+            circumference - length,
+            -offset
+        ));
+        offset += length;
+    }
+    segments
+}
+
+// Calculate language statistics
 fn calculate_language_stats(user: &User) -> Vec<LanguageStat> {
     let mut totals: HashMap<String, (u64, String)> = HashMap::new();
     let mut grand_total_bytes: u64 = 0;
@@ -176,9 +198,6 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
             query($login: String!) {
                 user(login: $login) {
                     name
-                    commitComments {
-                        totalCount
-                    }
                     contributionsCollection {
                         totalCommitContributions
                         totalPullRequestContributions
@@ -218,20 +237,21 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
         return Err("Failed to fetch user data. Check your token and username.".into());
     };
     let user = data.user;
-    let language_map: Vec<LanguageStat> = calculate_language_stats(&user);
-    let language_count = language_map.len().to_string();
+    let language_stats = calculate_language_stats(&user);
+    let language_count = language_stats.len().to_string();
+    let top_languages = &language_stats[..language_stats.len().min(LANGUAGE_SLOTS)];
     let mut languages = Vec::new();
     let mut languages_percentage = Vec::new();
-    let mut color = Vec::new();
-    for lang in language_map.iter().take(4) {
+    let mut colors = Vec::new();
+    for lang in top_languages {
         languages.push(xml_escape(&lang.name));
         languages_percentage.push(format!("{:.1}%", lang.percentage));
-        color.push(lang.color.clone());
+        colors.push(xml_escape(&lang.color));
     }
-    // Fewer than 6 languages: leave the unused slots blank
-    languages.resize(6, String::new());
-    languages_percentage.resize(6, String::new());
-    color.resize(6, "transparent".to_string());
+    // Fewer languages than slots: leave the unused slots blank
+    languages.resize(LANGUAGE_SLOTS, String::new());
+    languages_percentage.resize(LANGUAGE_SLOTS, String::new());
+    colors.resize(LANGUAGE_SLOTS, "transparent".to_string());
 
     let total_stars: u32 = user
         .repositories
@@ -259,7 +279,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
             ("q", format!("author:{username}").as_str()),
             ("sort", "author-date"),
             ("order", "desc"),
-            ("per_page", "3"),
+            ("per_page", COMMIT_SLOTS.to_string().as_str()),
         ])
         .header("User-Agent", "rust-github-stats")
         .header("Accept", "application/vnd.github+json")
@@ -275,37 +295,36 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
         println!("- {}: {headline}", item.repository.name);
         commit_lines.push(xml_escape(&headline));
     }
-    commit_lines.resize(3, String::new());
+    commit_lines.resize(COMMIT_SLOTS, String::new());
 
-    let svg = SVG_TEMPLATE
-        .replace(
-            "{{repositories}}",
-            &user.repositories.total_count.to_string(),
-        )
-        .replace("{{stars}}", &total_stars.to_string())
-        .replace("{{contributions}}", &contributions.to_string())
-        .replace("{{commit_1}}", &commit_lines[0])
-        .replace("{{commit_2}}", &commit_lines[1])
-        .replace("{{commit_3}}", &commit_lines[2])
-        .replace("{{language_count}}", &language_count)
-        .replace("{{color_1}}", &color[0])
-        .replace("{{color_2}}", &color[1])
-        .replace("{{color_3}}", &color[2])
-        .replace("{{color_4}}", &color[3])
-        .replace("{{color_5}}", &color[4])
-        .replace("{{color_6}}", &color[5])
-        .replace("{{language_1}}", &languages[0])
-        .replace("{{language_2}}", &languages[1])
-        .replace("{{language_3}}", &languages[2])
-        .replace("{{language_4}}", &languages[3])
-        .replace("{{language_5}}", &languages[4])
-        .replace("{{language_6}}", &languages[5])
-        .replace("{{language_1_percentage}}", &languages_percentage[0])
-        .replace("{{language_2_percentage}}", &languages_percentage[1])
-        .replace("{{language_3_percentage}}", &languages_percentage[2])
-        .replace("{{language_4_percentage}}", &languages_percentage[3])
-        .replace("{{language_5_percentage}}", &languages_percentage[4])
-        .replace("{{language_6_percentage}}", &languages_percentage[5]);
+    let mut replacements = vec![
+        (
+            "repositories".to_string(),
+            user.repositories.total_count.to_string(),
+        ),
+        ("stars".to_string(), total_stars.to_string()),
+        ("contributions".to_string(), contributions.to_string()),
+        ("language_count".to_string(), language_count),
+        ("donut_segments".to_string(), donut_segments(top_languages)),
+    ];
+    for (i, line) in commit_lines.into_iter().enumerate() {
+        replacements.push((format!("commit_{}", i + 1), line));
+    }
+    for (i, pct) in languages_percentage.into_iter().enumerate() {
+        replacements.push((format!("language_{}_percentage", i + 1), pct));
+    }
+    for (i, name) in languages.into_iter().enumerate() {
+        replacements.push((format!("language_{}", i + 1), name));
+    }
+    for (i, color) in colors.into_iter().enumerate() {
+        replacements.push((format!("color_{}", i + 1), color));
+    }
+
+    let svg = replacements
+        .iter()
+        .fold(SVG_TEMPLATE.to_string(), |svg, (key, value)| {
+            svg.replace(&format!("{{{{{key}}}}}"), value)
+        });
     fs::write(SVG_OUTPUT, svg)?;
     println!("Wrote {SVG_OUTPUT}");
 
